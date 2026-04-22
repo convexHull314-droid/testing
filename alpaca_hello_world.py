@@ -7,27 +7,28 @@ queries account info and a stock snapshot, and prints the results.
 import os
 import sys
 from datetime import datetime
+from pathlib import Path
 
+from dotenv import load_dotenv
 from alpaca.trading.client import TradingClient
 from alpaca.data.historical import StockHistoricalDataClient
-from alpaca.data.requests import StockLatestQuoteRequest, StockSnapshotRequest
+from alpaca.data.requests import StockLatestQuoteRequest
 
 
 def main():
-    # --- API Key Setup ---
+    # --- Load .env file from the script's directory ---
+    env_path = Path(__file__).resolve().parent / ".env"
+    load_dotenv(env_path)
+
     api_key = os.environ.get("ALPACA_API_KEY", "")
     secret_key = os.environ.get("ALPACA_SECRET_KEY", "")
 
-    if not api_key or not secret_key:
-        print("ERROR: Set ALPACA_API_KEY and ALPACA_SECRET_KEY environment variables.")
+    if not api_key or not secret_key or api_key == "your-key-here":
+        print("ERROR: Set your Alpaca API keys in the .env file.")
+        print(f"  Edit: {env_path}")
         print()
-        print("  On Linux/macOS:")
-        print('    export ALPACA_API_KEY="your-key-here"')
-        print('    export ALPACA_SECRET_KEY="your-secret-here"')
-        print()
-        print("  On Windows (PowerShell):")
-        print('    $env:ALPACA_API_KEY="your-key-here"')
-        print('    $env:ALPACA_SECRET_KEY="your-secret-here"')
+        print("  ALPACA_API_KEY=your-key-here")
+        print("  ALPACA_SECRET_KEY=your-secret-here")
         print()
         print("Get free keys at: https://app.alpaca.markets/signup")
         sys.exit(1)
