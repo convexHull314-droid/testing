@@ -18,6 +18,12 @@ from alpaca.data.requests import StockLatestQuoteRequest
 def main():
     # --- Load .env file from the script's directory ---
     env_path = Path(__file__).resolve().parent / ".env"
+
+    # --- GDMS corporate proxy CA cert for SSL ---
+    ca_cert = Path(os.environ.get("USERPROFILE", "")) / "ClaudeCode" / "ROOTCA-GDMS.crt"
+    if ca_cert.exists():
+        os.environ.setdefault("REQUESTS_CA_BUNDLE", str(ca_cert))
+        os.environ.setdefault("SSL_CERT_FILE", str(ca_cert))
     load_dotenv(env_path)
 
     api_key = os.environ.get("ALPACA_API_KEY", "")
