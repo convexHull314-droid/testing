@@ -1,0 +1,6 @@
+data_type,file,record_count,fetched_at
+daily_bars,NOC_DAILY_BARS.csv,2513,2026-04-22 14:06:57
+weekly_bars,NOC_WEEKLY_BARS.csv,522,2026-04-22 14:06:57
+monthly_bars,NOC_MONTHLY_BARS.csv,120,2026-04-22 14:06:57
+options_chain,NOC_OPTIONS_CHAIN.csv,1448,2026-04-22 14:06:57
+option_bars,NOC_OPTION_BARS.csv,0,2026-04-22 14:06:57

@@ -1,0 +1,6 @@
+data_type,file,record_count,fetched_at
+daily_bars,GD_DAILY_BARS.csv,2513,2026-04-22 14:06:58
+weekly_bars,GD_WEEKLY_BARS.csv,522,2026-04-22 14:06:58
+monthly_bars,GD_MONTHLY_BARS.csv,120,2026-04-22 14:06:58
+options_chain,GD_OPTIONS_CHAIN.csv,1394,2026-04-22 14:06:58
+option_bars,GD_OPTION_BARS.csv,110,2026-04-22 14:06:58

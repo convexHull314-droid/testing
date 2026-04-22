@@ -1,0 +1,6 @@
+data_type,file,record_count,fetched_at
+daily_bars,LMT_DAILY_BARS.csv,2513,2026-04-22 14:06:24
+weekly_bars,LMT_WEEKLY_BARS.csv,522,2026-04-22 14:06:24
+monthly_bars,LMT_MONTHLY_BARS.csv,120,2026-04-22 14:06:24
+options_chain,LMT_OPTIONS_CHAIN.csv,2620,2026-04-22 14:06:24
+option_bars,LMT_OPTION_BARS.csv,130,2026-04-22 14:06:24

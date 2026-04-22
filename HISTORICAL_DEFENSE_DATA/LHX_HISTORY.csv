@@ -1,0 +1,6 @@
+data_type,file,record_count,fetched_at
+daily_bars,LHX_DAILY_BARS.csv,2513,2026-04-22 14:06:58
+weekly_bars,LHX_WEEKLY_BARS.csv,522,2026-04-22 14:06:58
+monthly_bars,LHX_MONTHLY_BARS.csv,120,2026-04-22 14:06:58
+options_chain,LHX_OPTIONS_CHAIN.csv,1240,2026-04-22 14:06:58
+option_bars,LHX_OPTION_BARS.csv,125,2026-04-22 14:06:58
